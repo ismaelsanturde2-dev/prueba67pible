@@ -1,0 +1,12 @@
+<div class="app-shell">
+  <app-navbar-header
+    (rutaSeleccionada)="registrarRuta($event)"
+    (accionPrincipalClick)="irADescarga()"
+  />
+
+  <main class="app-main">
+    <router-outlet />
+  </main>
+
+  <app-footer-bottom (volverArriba)="subirArriba()" />
+</div>
